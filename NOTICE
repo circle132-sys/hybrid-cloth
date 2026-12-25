@@ -1,0 +1,18 @@
+Hybrid Cloth
+Licensed under the GNU General Public License, version 3 or (at your option) any
+later version. See LICENSE.
+
+This is an unofficial, independent project. It is not affiliated with, endorsed
+by or supported by ZOZO, Inc., st-tech or the Blender Foundation.
+
+ZOZO's Contact Solver
+  https://github.com/st-tech/ppf-contact-solver
+  Copyright its authors, licensed under the Apache License, Version 2.0.
+  Hybrid Cloth can start this solver as a separate program. No part of it is
+  included in this repository or in the extension package. Users who want it
+  download it themselves from the address above, under its own license.
+
+Blender is a registered trademark of the Blender Foundation.
+Other names belong to their respective owners.
+
+This project was developed with the assistance of AI (Claude, by Anthropic).

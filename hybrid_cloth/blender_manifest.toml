@@ -1,0 +1,20 @@
+schema_version = "1.0.0"
+
+id = "hybrid_cloth"
+version = "0.1.0"
+name = "Hybrid Cloth"
+tagline = "Automatic cloth cleanup for animated characters (beta)"
+maintainer = "隔壁小王"
+type = "add-on"
+website = "https://github.com/circle132-sys/hybrid-cloth"
+
+tags = ["Animation", "Physics"]
+blender_version_min = "5.0.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Store simulation caches and run a solver you installed"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc", "/.git/", "/*.zip"]
