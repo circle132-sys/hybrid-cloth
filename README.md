@@ -120,6 +120,8 @@ but not usable. Run with `--help` for the rest.
 
 ## Test status
 
+The test data below was produced by running the tests with Claude Code.
+
 Only tested with **Blender 5.3 on Windows**. 5.0 to 5.2, Linux and macOS should
 work with Blender Cloth but have not been tried.
 

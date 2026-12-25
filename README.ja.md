@@ -86,6 +86,8 @@ blender -b file.blend -P hybrid_cloth/cli.py -- --object Character \
 
 ## テスト状況
 
+以下のテストデータは、Claude Code でテストを実行して得たものです。
+
 **Windows 版 Blender 5.3** でのみテストしています。5.0～5.2、Linux、macOS でも Blender のクロスは動くはずですが、試していません。
 
 デモシーン、120 フレーム：
