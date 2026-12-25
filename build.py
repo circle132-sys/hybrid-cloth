@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parent
 PACKAGE = ROOT / "hybrid_cloth"
 # Split so that filling them in across the repository leaves this file alone.
 PLACEHOLDERS = {"@@" + "AUTHOR@@": "Development Build", "@@" + "REPO@@": "https://example.com/"}
-RELEASE_FILES = [ROOT / name for name in ("README.md", "README.zh-TW.md", "NOTICE", "LICENSE")]
+RELEASE_FILES = [ROOT / name for name in ("README.md", "README.ja.md", "NOTICE", "LICENSE")]
 REQUIRED = ["__init__.py", "apply_pc2.py", "blender_backend.py", "blender_manifest.toml",
             "cli.py", "extract.py", "hybrid.py", "materials.py", "zozo_backend.py", "zozo_worker.py"]
 

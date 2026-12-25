@@ -5,7 +5,7 @@ skirt or coat, finds the frames where the body pokes through it, and simulates
 those frames with either Blender's built-in Cloth or
 [ZOZO's Contact Solver](https://github.com/st-tech/ppf-contact-solver).
 
-[繁體中文說明](README.zh-TW.md) · Version 0.1.0 · GPL-3.0-or-later
+[日本語](README.ja.md) · Version 0.1.0 · GPL-3.0-or-later
 
 > Unofficial project. Not affiliated with ZOZO, Inc., st-tech or the Blender
 > Foundation. The ZOZO solver is optional and is **not** included.
