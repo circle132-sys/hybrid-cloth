@@ -162,3 +162,9 @@ ZOZO's Contact Solver is a separate project by st-tech under the Apache License
 see [NOTICE](NOTICE).
 
 This project was developed with the assistance of AI (Claude).
+
+## Support
+
+If this project saved you time, consider buying me a coffee. It helps me fix bugs, keep up with new versions, and build more tools.
+
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/circlekxfi)
